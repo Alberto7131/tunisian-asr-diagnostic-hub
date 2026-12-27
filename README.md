@@ -4,6 +4,11 @@
 
 ![Power BI dashboard](docs/dashboard.png)
 
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
+![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+
 > All data is **invented**. The figures show how the method works. They are **not** a benchmark of any real speech-to-text model.
 
 ## English
@@ -33,6 +38,19 @@ The agents are simple sequential LLM calls with strict JSON output, without tool
 | Missed critical errors | 0 | 0 |
 
 The three prompt-injection cases passed. Three cases still fail: a French word in Arabic letters (G12), a spelling variant labelled as a local word (G14) and a local word labelled as "other" (G17). Prompt v2 was improved after looking at this same set, so its score is **optimistic**. Some city names are recognised by a fixed list, not by the model.
+
+## Démo en ligne
+
+Une démo publique est disponible sur Hugging Face Spaces :
+
+🔗 https://huggingface.co/spaces/elyess1980/tunisian-asr-diagnostic
+
+## Roadmap
+
+• Intégration audio réelle (analyse de fichiers WAV/MP3)
+• Déploiement public avec interface web Streamlit
+• Multi-évaluateurs et scoring de confiance
+• Export vers Supabase/PostgreSQL
 
 ### Limits
 - Invented sentences; the weekly trend was built for the demonstration.
